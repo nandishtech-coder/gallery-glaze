@@ -25,6 +25,7 @@ export type Database = {
           user_id: string
           verified: boolean
         }
+        ComputedFields: never
         Insert: {
           attempts?: number
           code_hash: string
@@ -56,6 +57,7 @@ export type Database = {
           name: string
           phone: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -84,6 +86,7 @@ export type Database = {
           id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           approved?: boolean
           approved_at?: string | null
@@ -125,6 +128,7 @@ export type Database = {
           thumbnail_url: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           background_url?: string | null
           created_at?: string
@@ -182,6 +186,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           cta_label?: string
@@ -232,6 +237,7 @@ export type Database = {
           success_rate: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           heading?: string
@@ -285,6 +291,7 @@ export type Database = {
           role: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           approved?: boolean
           company?: string | null
@@ -317,6 +324,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
@@ -349,6 +357,7 @@ export type Database = {
           project_status: string | null
           project_type: string | null
         }
+        ComputedFields: never
         Insert: {
           background_url?: string | null
           created_at?: string | null
