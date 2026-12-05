@@ -8,6 +8,13 @@
       "when": 1791556630392,
       "tag": "0000_admin_login_otps",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796482382513,
+      "tag": "0001_restrict_public_content_reads_and_contact_submissions",
+      "breakpoints": true
     }
   ]
 }

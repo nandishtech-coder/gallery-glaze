@@ -8,3 +8,4 @@
 - [x] Keep the typewriter steady, single, and fully readable when motion is reduced
 - [x] Finish gentle section snapping and link/button feedback without changing navigation or page content
 - [x] Remove unsafe nullable offer-date assertions from the Projects page
+- [x] Restrict selected public-table access rules without changing what the website displays

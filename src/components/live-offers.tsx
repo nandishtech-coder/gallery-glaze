@@ -98,7 +98,7 @@ export function LiveOffers({ isOpen, onToggle }: LiveOffersProps) {
       .then(({ data }) => { setProjects((data ?? []) as PublicProject[]); });
 
     supabase
-      .from("services")
+      .from("public_services")
       .select("id, title, price, price_suffix, discount_percent")
       .order("sort_order", { ascending: true })
       .then(({ data }) => { setServices((data ?? []) as Service[]); });

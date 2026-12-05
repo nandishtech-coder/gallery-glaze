@@ -124,7 +124,7 @@ function Index() {
         setLoading(false);
       });
     supabase
-      .from("services")
+      .from("public_services")
       .select("*")
       .order("sort_order", { ascending: true })
       .then(({ data }) => {

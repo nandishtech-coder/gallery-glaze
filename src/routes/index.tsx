@@ -116,7 +116,7 @@ function Home() {
 
   useEffect(() => {
     supabase
-      .from("site_stats")
+      .from("public_site_stats")
       .select(
         "hero_stat1_value, hero_stat1_label, hero_stat2_value, hero_stat2_label, hero_stat3_value, hero_stat3_label, hero_stat4_value, hero_stat4_label",
       )
@@ -125,10 +125,10 @@ function Home() {
       .then(({ data }) => {
         if (!data) return setStats(fallbackStats);
         setStats([
-          { value: data.hero_stat1_value, label: data.hero_stat1_label },
-          { value: data.hero_stat2_value, label: data.hero_stat2_label },
-          { value: data.hero_stat3_value, label: data.hero_stat3_label },
-          { value: data.hero_stat4_value, label: data.hero_stat4_label },
+          { value: data.hero_stat1_value ?? "50+", label: data.hero_stat1_label ?? "Projects delivered" },
+          { value: data.hero_stat2_value ?? "30+", label: data.hero_stat2_label ?? "Happy clients" },
+          { value: data.hero_stat3_value ?? "3+", label: data.hero_stat3_label ?? "Years experience" },
+          { value: data.hero_stat4_value ?? "24/7", label: data.hero_stat4_label ?? "Support on WhatsApp" },
         ]);
       });
   }, []);

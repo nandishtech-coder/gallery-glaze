@@ -394,6 +394,98 @@ export type Database = {
         }
         Relationships: []
       }
+      public_services: {
+        Row: {
+          cta_label: string | null
+          description: string | null
+          discount_percent: number | null
+          features: string[] | null
+          id: string | null
+          popular: boolean | null
+          price: string | null
+          price_suffix: string | null
+          sort_order: number | null
+          title: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          cta_label?: string | null
+          description?: string | null
+          discount_percent?: number | null
+          features?: string[] | null
+          id?: string | null
+          popular?: boolean | null
+          price?: string | null
+          price_suffix?: string | null
+          sort_order?: number | null
+          title?: string | null
+        }
+        Update: {
+          cta_label?: string | null
+          description?: string | null
+          discount_percent?: number | null
+          features?: string[] | null
+          id?: string | null
+          popular?: boolean | null
+          price?: string | null
+          price_suffix?: string | null
+          sort_order?: number | null
+          title?: string | null
+        }
+        Relationships: []
+      }
+      public_site_stats: {
+        Row: {
+          heading: string | null
+          hero_stat1_label: string | null
+          hero_stat1_value: string | null
+          hero_stat2_label: string | null
+          hero_stat2_value: string | null
+          hero_stat3_label: string | null
+          hero_stat3_value: string | null
+          hero_stat4_label: string | null
+          hero_stat4_value: string | null
+          projects_count: string | null
+          projects_label: string | null
+          subheading: string | null
+          success_label: string | null
+          success_rate: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          heading?: string | null
+          hero_stat1_label?: string | null
+          hero_stat1_value?: string | null
+          hero_stat2_label?: string | null
+          hero_stat2_value?: string | null
+          hero_stat3_label?: string | null
+          hero_stat3_value?: string | null
+          hero_stat4_label?: string | null
+          hero_stat4_value?: string | null
+          projects_count?: string | null
+          projects_label?: string | null
+          subheading?: string | null
+          success_label?: string | null
+          success_rate?: string | null
+        }
+        Update: {
+          heading?: string | null
+          hero_stat1_label?: string | null
+          hero_stat1_value?: string | null
+          hero_stat2_label?: string | null
+          hero_stat2_value?: string | null
+          hero_stat3_label?: string | null
+          hero_stat3_value?: string | null
+          hero_stat4_label?: string | null
+          hero_stat4_value?: string | null
+          projects_count?: string | null
+          projects_label?: string | null
+          subheading?: string | null
+          success_label?: string | null
+          success_rate?: string | null
+        }
+        Relationships: []
+      }
     }
     Functions: {
       has_role: {

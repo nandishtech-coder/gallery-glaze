@@ -43,7 +43,7 @@ function ServicesPage() {
 
   useEffect(() => {
     supabase
-      .from("services")
+      .from("public_services")
       .select("*")
       .order("sort_order", { ascending: true })
       .then(({ data }) => {

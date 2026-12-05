@@ -15,7 +15,7 @@ export function BetterBusiness() {
 
   useEffect(() => {
     supabase
-      .from("site_stats")
+      .from("public_site_stats")
       .select("heading, subheading, projects_count, projects_label, success_rate, success_label")
       .limit(1)
       .maybeSingle()
